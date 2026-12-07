@@ -1,0 +1,775 @@
+[
+ {
+  "region": "Abruzzo",
+  "city": "L’Aquila",
+  "name": "Associazione Donatella Tellini ONLUS",
+  "address": "Via Angelo Colagrande 2B, 67100 L’Aquila",
+  "phones": [
+   "Tel 3400905655"
+  ],
+  "email": "centroantiviolenza.laquila@gmail.com",
+  "website": "https://donatellatellini.it"
+ },
+ {
+  "region": "Abruzzo",
+  "city": "Pescara",
+  "name": "Associazione Ananke ONLUS",
+  "address": "Via Tavo 248, 65128 Pescara",
+  "phones": [
+   "Tel 0854283851",
+   "Tel/Fax 0854315294"
+  ],
+  "email": "info@centroananke.it",
+  "website": "https://www.centroananke.it"
+ },
+ {
+  "region": "Basilicata",
+  "city": "Potenza",
+  "name": "Casa delle donne Ester Scardaccione – Associazione Telefono donna Potenza",
+  "address": "Via dei Ligustri 32, Potenza",
+  "phones": [
+   "Tel 097155551"
+  ],
+  "email": "info@telefonodonnapotenza.it",
+  "website": "http://www.telefonodonnapotenza.it/home.html"
+ },
+ {
+  "region": "Calabria",
+  "city": "Cosenza",
+  "name": "Centro contro la violenza alle donne Roberta Lanzino",
+  "address": "Via S. Martino, 23 – 87100 Cosenza",
+  "phones": [
+   "Tel/fax: 098436311"
+  ],
+  "email": "centroantiviolenzalanzino@gmail.com",
+  "website": "https://www.centroantiviolenzalanzino.it"
+ },
+ {
+  "region": "Calabria",
+  "city": "Vibo Valentia",
+  "name": "Associazione Attivamente Coinvolte Onlus",
+  "address": "Via Marcello Salomone (snc) – 89812 Pizzo (VV)",
+  "phones": [
+   "Numero verde: 800802038",
+   "Cell: 3883510596"
+  ],
+  "email": "info@attivamentecoinvolte.org",
+  "website": "https://www.attivamentecoinvolte.org"
+ },
+ {
+  "region": "Campania",
+  "city": "Caserta",
+  "name": "Associazione Spazio Donna ONLUS",
+  "address": "Via Quartiere Vecchio 37, 81022 Casagiove (CE) · Via Paul Harris, c/o ASL CE1 – Palazzo della salute (zona ex Saint Gobain), 81100 Caserta",
+  "phones": [
+   "Tel/fax 0823354126"
+  ],
+  "email": "spaziodonnaonlus@libero.it",
+  "website": "https://www.spaziodonnaonlus.com"
+ },
+ {
+  "region": "Campania",
+  "city": "Napoli",
+  "name": "Associazione Arcidonna Napoli ONLUS",
+  "address": "Via Genova 19, 80143 Napoli",
+  "phones": [
+   "Tel 3343570152"
+  ],
+  "email": "arcidonnanapoli01@gmail.com",
+  "website": ""
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Bologna",
+  "name": "Casa delle donne per non subire violenza Aps – Gruppo SOS Donna Bologna – Associazione Trama di Terre – Associazione PerLeDonne",
+  "address": "Via Masia 19/A, 40138 Bologna · Via Saragozza 221/B, 40134 Bologna · Via Aldrovandi 31, 40026 Imola · Piazzale Giovanni dalle Bande Nere 11, 00176 Imola",
+  "phones": [
+   "Tel: 051333173",
+   "Tel. 051434345",
+   "Tel 0542067566",
+   "Tel. 370 3252064"
+  ],
+  "email": "centroantiviolenzaimola@gmail.com",
+  "website": "https://www.perledonneimola.it"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Ferrara",
+  "name": "Associazione Centro Donna Giustizia",
+  "address": "Via Terranuova 12b, 44121 Ferrara",
+  "phones": [
+   "Tel 0532247440 – 410335 – 790978",
+   "Fax 0532247440"
+  ],
+  "email": "centro@donnagiustizia.it",
+  "website": "https://www.centrodonnagiustizia.it"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Modena",
+  "name": "Associazione Casa delle donne contro la violenza Onlus – Centro Anti Violenza Vivere Donna Onlus",
+  "address": "Strada Vaciglio Nord 6, 41125 Modena · Viale De Amicis 59, 41012 Carpi",
+  "phones": [
+   "Tel 059361050",
+   "Tel 059653203",
+   "Cell 3385793957"
+  ],
+  "email": "viveredonna@gmail.com",
+  "website": "https://www.viveredonna.org"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Parma",
+  "name": "Associazione Centro antiviolenza ONLUS",
+  "address": "Vicolo Grossardi 8, 43125 Parma",
+  "phones": [
+   "Tel 0521238885"
+  ],
+  "email": "info@centroantiviolenzapr.it",
+  "website": "https://www.acavpr.it"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Piacenza",
+  "name": "Associazione La Città delle donne – Centro antiviolenza di Piacenza",
+  "address": "Stradone Farnese 22, 29121 Piacenza",
+  "phones": [
+   "Tel 0523334833"
+  ],
+  "email": "centroantiviolenzapc.donne@gmail.com",
+  "website": "https://www.centroantiviolenzadonnepc.it"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Reggio Emilia",
+  "name": "NONDASOLA – Associazione interculturale donne insieme contro la violenza",
+  "address": "Via Spani 12/A, 42124 Reggio Emilia",
+  "phones": [
+   "Tel 0522585643/44"
+  ],
+  "email": "info@nondasola.it",
+  "website": "https://www.nondasola.it"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Ravenna",
+  "name": "Associazione Demetra – Donne in aiuto – Associazione SOS Donna ONLUS Centro contro la violenza alle donne – Linea Rosa Onlus – linearosa.it",
+  "address": "Corso Garibaldi 116, 48022 Lugo · Via Laderchi 3, 48018 Faenza · Via Mazzini 57/A, 48121 Ravenna",
+  "phones": [
+   "Tel 054527168",
+   "Tel/fax 054622060",
+   "Tel/fax 0544216316"
+  ],
+  "email": "linearosa@racine.ra.it",
+  "website": "https://www.sosdonna.com"
+ },
+ {
+  "region": "Emilia-Romagna",
+  "city": "Rimini",
+  "name": "Associazione Rompi il Silenzio APS – Sede legale e Sportello di Ascolto c/o CGIL – Sito web: https://www.rompiilsilenzio.org",
+  "address": "Via Caduti di Marzabotto, 30 , Rimini · Centralino: Tel 346 5016665",
+  "phones": [],
+  "email": "info@rompiilsilenzio.org",
+  "website": ""
+ },
+ {
+  "region": "Friuli Venezia Giulia",
+  "city": "Gorizia",
+  "name": "Associazione Da donna a DONNA Onlus – Associazione di volontariato SOS Rosa",
+  "address": "Via Galvani 18, 34074 Monfalcone · Via Diaz 5, 34170 Gorizia",
+  "phones": [
+   "Tel/fax 0481474700",
+   "Tel/fax 048132954"
+  ],
+  "email": "sosrosagorizia@gmail.com",
+  "website": "https://www.sosrosagorizia.it"
+ },
+ {
+  "region": "Friuli Venezia Giulia",
+  "city": "Pordenone",
+  "name": "Associazione Voce Donna ONLUS – vocedonnapn.it",
+  "address": "Via Benedetto Cairoli 1, 33170 Pordenone",
+  "phones": [
+   "Tel/fax 043421779"
+  ],
+  "email": "info@vocedonnapn.it",
+  "website": ""
+ },
+ {
+  "region": "Friuli Venezia Giulia",
+  "city": "Trieste",
+  "name": "Associazione G.O.A.P. Onlus – Gruppo Operatrici Antiviolenza e Progetti",
+  "address": "Via San Silvestro 5, 34121 Trieste",
+  "phones": [
+   "Tel 0403478778"
+  ],
+  "email": "info@goap.it",
+  "website": "https://www.goap.it"
+ },
+ {
+  "region": "Friuli Venezia Giulia",
+  "city": "Udine",
+  "name": "Associazione Voce Donna ONLUS – vocedonnapn.it – IOTUNOIVOI – Donne Insieme",
+  "address": "Via del Din 9A – 33028 Tolmezzo (UD) · Via Pradamano 41/B, 33100 Udine",
+  "phones": [
+   "Tel 0433949021",
+   "Tel 0432421011 – 335 1389212"
+  ],
+  "email": "Email antigone@iotunoivoi.it",
+  "website": "https://www.iotunoivoi.it"
+ },
+ {
+  "region": "Lazio",
+  "city": "Frosinone",
+  "name": "Centro antiviolenza Stella Polare",
+  "address": "Via Lungoliri Cavour 12, 03039 Sora (FR)",
+  "phones": [
+   "Tel 0776/839275"
+  ],
+  "email": "info@risorsedonna.org",
+  "website": "https://www.risorsedonna.org"
+ },
+ {
+  "region": "Lazio",
+  "city": "Rieti",
+  "name": "Il Nido di Ana – FB: Il Nido di Ana",
+  "address": "Piazza Vittorio Emanuele 17/d, 02100 Rieti",
+  "phones": [
+   "Tel 0746280512"
+  ],
+  "email": "ilnidodiana.odv@gmail.com",
+  "website": "https://www.centroantiviolenzarieti.it"
+ },
+ {
+  "region": "Lazio",
+  "city": "Roma",
+  "name": "Associazione Donne in genere ONLUS – FB: Centro Antiviolenza Donna LISA – Casa delle donne Lucha y Siesta",
+  "address": "Via Rosina Anselmi 41, 00139 Roma · Via Lucio Sestio 10, 00174 Roma",
+  "phones": [
+   "Tel 328 6967602",
+   "Tel 3291221342"
+  ],
+  "email": "segreterialys@gmail.com",
+  "website": "https://www.asscasadelledonneluchaysiesta"
+ },
+ {
+  "region": "Lazio",
+  "city": "Viterbo",
+  "name": "Associazione Erinna – donne contro la violenza ONLUS – FB: Associazione Erinna",
+  "address": "Via del Bottalone 9, 01100 Viterbo",
+  "phones": [
+   "Tel 0761342056"
+  ],
+  "email": "e.rinna@yahoo.it",
+  "website": ""
+ },
+ {
+  "region": "Liguria",
+  "city": "Genova",
+  "name": "Il cerchio delle relazioni – Centro per non subire violenza Onlus (da U.D.I) APS",
+  "address": "Piazza Colombo 3/7, 16121 Genova · Via Cairoli 14/7, 16124 Genova",
+  "phones": [
+   "Tel 010587072",
+   "cell 3491163601",
+   "Tel 0102461716",
+   "Cell: 3939712414"
+  ],
+  "email": "pernonsubireviolenza@gmail.com",
+  "website": "https://www.pernonsubireviolenza.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Bergamo",
+  "name": "Associazione Aiuto Donna Uscire dalla Violenza",
+  "address": "Via XXIV Maggio 30, 24128 Bergamo",
+  "phones": [
+   "Tel 3896177714"
+  ],
+  "email": "info@aiutodonna.it",
+  "website": "https://www.aiutodonna.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Brescia",
+  "name": "Associazione Onlus Casa delle donne CaD",
+  "address": "Via S.Faustino 38, 25122 Brescia",
+  "phones": [
+   "Tel 0302807198",
+   "Tel/fax 0302400636"
+  ],
+  "email": "casa@casadelledonne-bs.it",
+  "website": "https://www.casadelledonne-bs.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Como",
+  "name": "Telefono Donna Como – Società Cooperativa Sociale L’una e le altre",
+  "address": "Via G. Ferrari 9, 22100 Como · Via Martino Anzi, 8 22100 Como",
+  "phones": [
+   "N. Verde 800166656",
+   "Tel 031304585",
+   "Cell 3333908955",
+   "Tel. 031304585"
+  ],
+  "email": "casa@lunaelealtre.it",
+  "website": "https://www.telefonodonnacomo.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Cremona",
+  "name": "Associazione Incontro Donna Antiviolenza – AIDA – Associazione donne contro la violenza – ONLUS – Associazione M.I.A Movimento Incontro Ascolto",
+  "address": "Via Palestro 28, 26100 Cremona · Via Mercato 27, 26013 Crema · Via Achille Grandi, 28 26041 Casalmaggiore",
+  "phones": [
+   "Tel/fax 0372801427",
+   "Tel/fax 037380999",
+   "Cell 3393506466",
+   "Tel 0375 061754"
+  ],
+  "email": "gruppomia@gmail.com",
+  "website": "https://www.controlaviolenza.com"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Lecco",
+  "name": "L’altra Metà del Cielo – Telefono Donna",
+  "address": "Via Sant’Ambrogio 17, 23807 Merate · Via Solferino 13A, 23900 Lecco",
+  "phones": [
+   "Tel 039 9900678",
+   "Fax 039 9270978",
+   "Tel. 0341 363484"
+  ],
+  "email": "teldonnalecco@gmail.com",
+  "website": "https://www.telefonodonnalecco.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Lodi",
+  "name": "Associazione L’Orsa Minore Onlus, Lodi (MI)",
+  "address": "Via Paolo Gorini 21, 26900 Lodi",
+  "phones": [
+   "Tel 0371 840477",
+   "Cell. 331 3495221"
+  ],
+  "email": "lorsaminore.ets@centroantiviolenzalodi.it",
+  "website": "https://www.centroantiviolenzalodi.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Mantova",
+  "name": "Associazione Volontarie del Telefono Rosa Mantova",
+  "address": "Via Indipendenza 2, 46100 Mantova",
+  "phones": [
+   "Tel 0376 225656",
+   "Cell. 348 9910043"
+  ],
+  "email": "telefonorosamantova@gmail.com",
+  "website": ""
+ },
+ {
+  "region": "Lombardia",
+  "city": "Milano",
+  "name": "Casa di Accoglienza delle Donne Maltrattate Onlus – Cerchi d’acqua Cooperativa Sociale – cerchidacqua.org – Donne insieme contro la violenza ONLUS",
+  "address": "Via Piacenza 14, 20135 Milano · Via Verona 9, 20135 Milano · Via dei Pini 8, 20090 Pieve Emanuele",
+  "phones": [
+   "Tel 0255015519",
+   "Tel 0258430117",
+   "Fax 0258311549",
+   "Tel/fax 02090420110",
+   "Tel. 0290422123",
+   "Cell. 3339930670"
+  ],
+  "email": "info@donneinsieme.org",
+  "website": "https://www.donneinsieme.org"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Monza",
+  "name": "CA.DO.M – Centro di aiuto alle donne maltrattate",
+  "address": "Via Donatello 12, 20900 Monza",
+  "phones": [
+   "Tel 0392840006"
+  ],
+  "email": "info@cadom.it",
+  "website": "https://www.cadom.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Pavia",
+  "name": "Cooperativa Onlus LiberaMente – Percorsi di donne contro la violenza",
+  "address": "Corso Garibaldi 69, 27100 Pavia",
+  "phones": [
+   "Tel 038232136",
+   "Numero verde 800306850"
+  ],
+  "email": "centroantiviolenzapv@gmail.com",
+  "website": "https://www.centroantiviolenzapavia.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Sondrio",
+  "name": "Il Coraggio di Frida",
+  "address": "Via Fracaiolo 3, 23100 Sondrio",
+  "phones": [
+   "Tel 335346178"
+  ],
+  "email": "coraggiodifrida@gmail.com",
+  "website": "https://www.ilcoraggiodifrida.it"
+ },
+ {
+  "region": "Lombardia",
+  "city": "Varese",
+  "name": "Associazione EOS Centro di ascolto e accompagnamento contro la violenza e i maltrattamenti alle donne",
+  "address": "Via Robbioni 14, 21100 Varese",
+  "phones": [
+   "Tel 0332231271",
+   "Cell 3494074758/3703264428",
+   "Fax 0332496511"
+  ],
+  "email": "eosvarese4@gmail.com",
+  "website": "http://www.eosvarese.org"
+ },
+ {
+  "region": "Marche",
+  "city": "Ancona",
+  "name": "Donne e Giustizia ODV",
+  "address": "Via Senigallia, 16, 60126 Ancona · N.verde 800032810",
+  "phones": [
+   "Tel/fax 071205376"
+  ],
+  "email": "donne.giustizia@gmail.com",
+  "website": "https://www.donnegiustizia.org"
+ },
+ {
+  "region": "Piemonte",
+  "city": "Alessandria",
+  "name": "Centro Antiviolenza ME.DEA",
+  "address": "via dei Guasco 47, 15121 Alessandria · Via Magnocavallo 11, 15033 Casale Monferrato",
+  "phones": [
+   "Tel 800098981"
+  ],
+  "email": "me.deacontroviolenza@gmail.com",
+  "website": "https://www.medeacontroviolenza.it"
+ },
+ {
+  "region": "Piemonte",
+  "city": "Torino",
+  "name": "Centri Antiviolenza E.M.M.A. onlus – Associazione Svolta Donna",
+  "address": "Via G. Passalacqua 6 b, 10122 Torino · Stradale Finestrelle 1, 10064 Pinerolo (TO)",
+  "phones": [
+   "Tel 3664607803",
+   "Tel 800093900"
+  ],
+  "email": "centroantiviolenza@svoltadonnaodv.com",
+  "website": "https://www.svoltadonnaodv.com"
+ },
+ {
+  "region": "Puglia",
+  "city": "Bari",
+  "name": "Centro antiviolenza Safiya (Centro di Promozione Sociale e Culturale delle Donne APS) – Centro antiviolenza Pandora",
+  "address": "Via Don Luigi Sturzo nc, 70044 Polignano a Mare · Piazza Rosa Luxemburg 33, 70056 Molfetta · Via Marina c/o Municipio, 70054 Giovinazzo",
+  "phones": [
+   "Tel 3332640790 – 0804249828",
+   "Tel 0805675384",
+   "Numero Verde: 800 744 006"
+  ],
+  "email": "infocavpandora@gmail.com",
+  "website": "https://www.centroantiviolenzasafiya.it"
+ },
+ {
+  "region": "Puglia",
+  "city": "Barletta",
+  "name": "Osservatorio Giulia e Rossella – Centro antiviolenza ONLUS",
+  "address": "Via Ferdinando d’Aragona 143, 76121 Barletta",
+  "phones": [
+   "Tel 0883414659",
+   "Cell.3803473374; 388 7504780"
+  ],
+  "email": "centroantiviolenzabarletta@gmail.com",
+  "website": ""
+ },
+ {
+  "region": "Puglia",
+  "city": "Brindisi",
+  "name": "Associazione IO DONNA",
+  "address": "Via Tor Pisana, 98, V piano, Brindisi",
+  "phones": [
+   "Tel 0831522034",
+   "Cell 3203253755, h/243292236792"
+  ],
+  "email": "iodonna.cav@libero.it",
+  "website": ""
+ },
+ {
+  "region": "Puglia",
+  "city": "Taranto",
+  "name": "Associazione Alzaia ONLUS – alzaiaonlus.wordpress.com",
+  "address": "Via Dante 221 1/B, 74121 Taranto",
+  "phones": [
+   "Tel 0997786652",
+   "Fax 0997786663",
+   "Cell 3271833451"
+  ],
+  "email": "alzaiaonlus@libero.it",
+  "website": ""
+ },
+ {
+  "region": "Puglia",
+  "city": "Trani",
+  "name": "Centro Antiviolenza Save della Cooperativa Promozione Sociale e Solidarietà",
+  "address": "Via G.di Vittorio 60, Trani",
+  "phones": [
+   "Tel 0883501407"
+  ],
+  "email": "savetrani@virgilio.it",
+  "website": "http://www.csvbari.com/trani-save-contro-la-violenza/"
+ },
+ {
+  "region": "Sardegna",
+  "city": "Nuoro",
+  "name": "Onda Rosa ONLUS – FB Centro Antiviolenza Onda Rosa – Nuoro",
+  "address": "Via Walter Bonatti snc, 08100 Nuoro",
+  "phones": [
+   "Tel 078438883"
+  ],
+  "email": "ondarosa.nuoro@tiscali.it",
+  "website": "https://www.ondarosanuoro.it"
+ },
+ {
+  "region": "Sicilia",
+  "city": "Enna",
+  "name": "Associazione DonneInsieme “Sandra Crescimanno” – C/O Ospedale Michele Chiello",
+  "address": "Contrata Bellia snc, 94015 Piazza Armerina",
+  "phones": [
+   "Tel 0935982436",
+   "Cell 3209440262"
+  ],
+  "email": "associazionedonneinsieme@gmail.com",
+  "website": "https://www.associazionedonneinsieme.it"
+ },
+ {
+  "region": "Sicilia",
+  "city": "Catania",
+  "name": "Associazione Thamaia ONLUS",
+  "address": "Via Macherione 14, 95127 Catania",
+  "phones": [
+   "Tel/fax 0957223990"
+  ],
+  "email": "centroantiviolenza@thamaia.org",
+  "website": "https://www.thamaia.org"
+ },
+ {
+  "region": "Sicilia",
+  "city": "Messina",
+  "name": "CEDAV Centro donne antiviolenza ONLUS – Associazione Al tuo fianco Onlus",
+  "address": "Via Cesareo 24, 98122 Messina · Via Antonio Spinelli snc, 98023 Furci Siculo",
+  "phones": [
+   "Tel/fax 0902130166",
+   "Cell 3452630913",
+   "Cell 3206329120"
+  ],
+  "email": "altuofianco.onlus@virgilio.it",
+  "website": ""
+ },
+ {
+  "region": "Sicilia",
+  "city": "Palermo",
+  "name": "Associazione Le Onde ONLUS",
+  "address": "Viale Campania 25, 90144 Palermo",
+  "phones": [
+   "Tel 091327973"
+  ],
+  "email": "leonde@tin.it",
+  "website": "https://www.leonde.org"
+ },
+ {
+  "region": "Toscana",
+  "city": "Arezzo",
+  "name": "Associazione Pronto Donna ONLUS",
+  "address": "Piazzetta delle Logge del Grano 15, 52100 Arezzo",
+  "phones": [
+   "Tel. 0575355053"
+  ],
+  "email": "info@prontodonna.it",
+  "website": "https://www.prontodonna.it"
+ },
+ {
+  "region": "Toscana",
+  "city": "Grosseto",
+  "name": "Associazione Olympia De Gouges ONLUS – FB Centro Antiviolenza Grosseto – Associazione Olympia de Gouges",
+  "address": "Via Ansedonia 6, 58100 Grosseto · Via Steeb, 1 – 58015 Orbetello (GR)",
+  "phones": [
+   "Tel 0564413884 – H/24 Cell. 348 0992098",
+   "Cell. 348 9376554"
+  ],
+  "email": "ass.olympia.orb@gmail.com",
+  "website": "https://www.olympiadegouges.org"
+ },
+ {
+  "region": "Toscana",
+  "city": "Lucca",
+  "name": "Associazione Casa delle Donne ONLUS – Centro Antiviolenza Luna",
+  "address": "Via Marco Polo 6, 55049 Viareggio · Segreteria Tel/fax 0584/56136 · Via Giuseppe Ungaretti 86, 55100 Lucca",
+  "phones": [
+   "Numero verde: 800800811",
+   "Tel 0583997928",
+   "Cell 341180205"
+  ],
+  "email": "mail@associazioneluna.it",
+  "website": "https://www.associazioneluna.it"
+ },
+ {
+  "region": "Toscana",
+  "city": "Massa Carrara",
+  "name": "Associazione A.R.P.A",
+  "address": "Viale Eugenio Chiesa 47, 54033",
+  "phones": [
+   "Cell h/24: 3776994263"
+  ],
+  "email": "associarpa@gmail.com",
+  "website": "https://www.arparita.blogspot.com"
+ },
+ {
+  "region": "Toscana",
+  "city": "Pisa",
+  "name": "Associazione Casa della Donna APS – Associazione Frida",
+  "address": "Via Galli Tassi 8, 56126 Pisa · Via dei Beccai 54, 56028 San Miniato (Pisa)",
+  "phones": [
+   "Tel 050561628",
+   "Cell h/24: 3467578833"
+  ],
+  "email": "apsfrida@gmail.com",
+  "website": "https://www.associazionefrida.it"
+ },
+ {
+  "region": "Toscana",
+  "city": "Prato",
+  "name": "Associazione Percorsi di Libertà – Centro La Nara – Fb: CentroAntiviolenzaLaNara",
+  "address": "Via Pallacorda, 6, 59100 Prato",
+  "phones": [
+   "tel 057434472"
+  ],
+  "email": "lanara@alicecoop.it",
+  "website": ""
+ },
+ {
+  "region": "Toscana",
+  "city": "Siena",
+  "name": "Associazione Amica Donna Aps – FB Donna Amica – Associazione Donne Insieme Val d’Elsa Aps – donneinsiemevaldelsa.blogspot.it – Associazione Donna Chiama Donna",
+  "address": "Via G. Sabatini 49, 53042 Chianciano Terme · Via XXV Aprile n°122, 53034 Colle di Val d’Elsa · Via Roma 75/77 – 53100 Siena",
+  "phones": [
+   "Cell 329 3050686",
+   "Cell Emergenze 3279999228",
+   "Tel/fax 0577602273",
+   "Cell 3662067788",
+   "Tel. 0577 288967",
+   "Cell 3472220188"
+  ],
+  "email": "ass.donnachiamadonna@gmail.com",
+  "website": "https://www.associazioneamicadonna.it"
+ },
+ {
+  "region": "Trentino-Alto Adige",
+  "city": "Bolzano",
+  "name": "GEA – per la solidarietà femminile contro la violenza – Donne contro la violenza – Frauen gegen Gewalt – ONLUS",
+  "address": "Via del Ronco 21, 39100 Bolzano · Corso Libertà 184/A, 39012 Merano",
+  "phones": [
+   "N. Verde 800276433",
+   "Tel 0471513399",
+   "Fax 0471513398",
+   "Tel 0473222335 – 800014008"
+  ],
+  "email": "info@donnecontrolaviolenza.org",
+  "website": "https://www.frauengegengewalt.org; www.donnecontrolaviolenza.org"
+ },
+ {
+  "region": "Trentino-Alto Adige",
+  "city": "Trento",
+  "name": "Centro Antiviolenza Trento – Associazione Coordinamento Donne ONLUS",
+  "address": "Via Dogana 1, 38122 Trento",
+  "phones": [
+   "Tel 0461220048"
+  ],
+  "email": "centroantiviolenzatn@gmail.com",
+  "website": "https://www.coordinamentodonneditrento.it"
+ },
+ {
+  "region": "Umbria",
+  "city": "Terni",
+  "name": "Associazione L’Albero di Antonia – Associazione Libera…mente Donna ETS – Sede a Terni – Sede a Perugia",
+  "address": "Viale 1 Maggio 36, 05018 Orvieto · Via Plinio il Giovane n.21 · Via della Milizia 4, 06134 Ponte Pattoli",
+  "phones": [
+   "Tel 0763 300944",
+   "Cell 380 7808182",
+   "Cell 342 3029409"
+  ],
+  "email": "centroantiviolenzaperugia@gmail.com",
+  "website": "https://www.liberamentedonna.it"
+ },
+ {
+  "region": "Valle d'Aosta",
+  "city": "Aosta",
+  "name": "Associazione Centro Donne contro la violenza",
+  "address": "Via Torino, 18 (1 piano) 11100 AOSTA",
+  "phones": [
+   "Tel 344 0789888 – attivo tutti i giorni – dalle 8 alle 20",
+   "Tel 0165 238750"
+  ],
+  "email": "cdvaosta@libero.it",
+  "website": "https://www.centrocontrolaviolenza-ao.it"
+ },
+ {
+  "region": "Veneto",
+  "city": "Belluno",
+  "name": "Associazione Belluno – Donna ONLUS",
+  "address": "Via del Piave 5, 32100 Belluno · – lunedì 0439885118 · – da martedì a venerdì 0437981577",
+  "phones": [
+   "Tel 3933981577",
+   "Fax 0437981577"
+  ],
+  "email": "bellunodonna@libero.it",
+  "website": "https://www.bellunodonna.it"
+ },
+ {
+  "region": "Veneto",
+  "city": "Padova",
+  "name": "Centro Veneto Progetti Donna ODV",
+  "address": "Via Tripoli 3, 35141 Padova",
+  "phones": [
+   "Tel 0498721277",
+   "n. Verde 800814681"
+  ],
+  "email": "info@centrodonnapadova.it",
+  "website": "https://www.centrodonnapadova.it"
+ },
+ {
+  "region": "Veneto",
+  "city": "Venezia",
+  "name": "Cooperativa Sociale ISIDE",
+  "address": "Via Bissagola 14, 30172 Mestre · Centro Antiviolenza Estia – Cell 3429757092 · Centro Antiviolenza Nilde – Cell 3475575717 · Centro Antiviolenza Sonia – Cell 3492420066",
+  "phones": [],
+  "email": "info@isidecoop.com",
+  "website": "https://www.isidecoop.com"
+ },
+ {
+  "region": "Veneto",
+  "city": "Verona",
+  "name": "Associazione Volontarie del Telefono Rosa Verona",
+  "address": "Via S.Toscana 9 – 37129 Verona",
+  "phones": [
+   "Tel 0458015831"
+  ],
+  "email": "trverona@gmail.com",
+  "website": "https://www.telefonorosaverona.it"
+ },
+ {
+  "region": "Veneto",
+  "city": "Vicenza",
+  "name": "QUESTA CITTA’ – Spazio donna",
+  "address": "Via Schiavonetti 8, 36061 Bassano del Grappa",
+  "phones": [
+   "Tel 0424521483"
+  ],
+  "email": "spaziodonna@hotmail.it",
+  "website": "https://www.spaziodonna.org"
+ }
+]
